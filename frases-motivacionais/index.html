@@ -23,7 +23,7 @@
         // Array de frases motivacionais (Armazena as frases motivacionais)
 
         const numeroAleatorio = Math.floor(Math.random() * frases.length); 
-        // Gera um número aleatório entre 0 e o tamanho do array de frases
+        // Math.random() gera um número aleatório entre 0 e 1, (*) multiplicamos pelo tamanho do array (frases.length) e arredondamos para baixo com Math.floor() para ter um número inteiro.
 
         const frase = frases[numeroAleatorio]; 
         // Seleciona uma frase aleatória do array
